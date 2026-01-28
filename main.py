@@ -8,3 +8,6 @@ print("haha")
 
 def sample():
     print("This is a function")
+
+def sample():
+    print("This is a function")

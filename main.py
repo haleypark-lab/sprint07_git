@@ -5,3 +5,6 @@ print(a * b)
 print("Yun")
 print("I")
 print("haha")
+
+def sample():
+    print("This is a function")
